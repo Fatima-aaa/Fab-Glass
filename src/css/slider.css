@@ -1,0 +1,25 @@
+.owl-carousel .item {
+    background: #4caf50;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+  }
+  .swiper-pagination-bullet {
+    all: unset !important; 
+  }
+
+
+  
+.swiper-slide img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 10px; /* Optional: Add rounded corners */
+  }
+  
+  
+  .swiper-slide:hover img {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Light shadow effect */
+  }
+  
+  .swiper-button-prev 

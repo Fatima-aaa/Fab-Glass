@@ -1,0 +1,72 @@
+.reg-form-box {
+    border: 1px solid #ebe5e5;
+    width: 60%;
+    height: 575px;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.separator {
+    display: flex;
+    flex-direction: column; /* Align items vertically */
+    align-items: center; /* Center items horizontally */
+    gap: 10px; /* Space between the lines and text */
+  }
+  
+  .line {
+    width: 2px; /* Thickness of the vertical line */
+    height: 135px; /* Height of each line */
+    background-color: rgb(219, 218, 218); /* Line color */
+  }
+  
+  .separator span {
+    font-size: 12px; /* Text size */
+    font-weight: 100; /* Text weight */
+    color: rgb(44, 43, 43); /* Text color */
+  }
+  
+  .bottom-form {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .btnyellow2 {
+    display: block;
+    text-align: center;
+    background-color: #fed33d !important;
+    color: black !important;
+    font-weight: 500 !important;
+    font-size: 14px !important;
+    margin-left: 15px !important;
+    padding-bottom: 30px !important;
+    margin-right: 15px !important;
+    height: 15px !important;
+    width: 40%;
+}
+
+.btnyellow {
+    display: block;
+    text-align: center;
+    background-color: #fed33d !important;
+    color: black !important;
+    font-weight: 500 !important;
+    font-size: 12px !important;
+    margin-left: 15px !important;
+    padding-bottom: 30px !important;
+    margin-right: 15px !important;
+    height: 32px !important;
+}
+
+.google-btn-btn {
+    border: 1px solid #ebe5e5;
+    border-radius: 27px;
+    text-align: center;
+    width: 70%;
+    height: 42px;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}

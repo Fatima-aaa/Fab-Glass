@@ -1,0 +1,373 @@
+.qmark {
+   margin-right: -100px;
+}
+
+.topright {
+    
+    padding-left: 0px;
+    padding-right: 0px;
+}
+
+.fabLogo {
+    margin-top: -30px;
+    padding-left: 25px;
+}
+
+.searchbar {
+    padding-left: 0px !important;
+    border: 2px solid rgb(180, 180, 180) !important;
+    border-radius: 0px !important;
+    height: 45px;
+    width: 90% !important;
+    padding-left: 10px !important;
+
+    position: relative;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -ms-flex-align: stretch;
+    align-items: stretch;
+    width: 100%;
+}
+
+.srch-btn {
+    border: 0px;
+    background: transparent;
+}
+
+
+.searchinput::placeholder {
+    font-size: 15px;         
+    color: rgb(189, 183, 183) !important;        
+    opacity: 1;     
+    font-weight: 400;   
+    height: 45px;
+    width: 90%;      
+}
+
+.searchinput{
+    border: 0px !important;
+    width: 92% !important;
+    border: transparent !important; 
+}
+
+.searchinput:focus {
+    border: transparent !important
+}
+
+.chatgpt{
+    font-size: 11px;
+    color: grey;
+    text-align: end;
+    margin-top: -20px;
+    width: 90% !important;
+}
+
+.dropdwn {
+    border: 0px !important;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    
+}
+
+.dropdowndiv {
+    width: 13% !important;
+}
+
+.returns {
+    text-decoration: none;
+}
+
+.returnp {
+    font-size: 12px;
+    font-weight: 300;
+    color: grey;
+    
+}
+
+.returnp2 {
+    margin-top: -40px;
+    font-size: 13px;
+    font-weight: 500;
+    color: black;
+}
+
+.cart {
+    width: 60%;
+}
+
+.bluenav {
+    background-color: #0062a9;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin-left: -10px;
+    margin-right: -10px;
+    color: white;
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.yellowbox {
+    background: #ffb703;
+    height: 40px;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    margin-top: -15px;
+    height: 65px;
+    width: 105%;
+}
+.yellowbox button {
+    all: unset;
+    color: #262626;
+    font-weight: 500;
+    margin-right: 5px;
+}
+
+.bulkbuy {
+    padding: 3px 20px;
+    color: #fff;
+    font-weight: 600;
+    line-height: 1.2;
+    font-size: 16px;
+    position: relative;
+    text-align: center;
+    border-right: 2px solid #fff;
+    margin-bottom: 12px;
+    margin-top: 12px !important;
+}
+.bulkbuy button {
+    all: unset;
+}
+
+.promotions {
+    padding: 3px 20px;
+    color: #fff;
+    font-weight: 600;
+    line-height: 1.2;
+    font-size: 16px;
+    position: relative;
+    text-align: center;
+    border-right: 2px solid #fff;
+    margin-bottom: 12px;
+    margin-top: 12px !important;
+}
+.promotions button {
+    all: unset;
+}
+
+.desideas {
+    padding-top: 3px;
+    padding-bottom: 3px;
+    color: #fff;
+    font-weight: 600;
+    line-height: 1.2;
+    font-size: 16px;
+    position: relative;
+    text-align: center;
+    border-right: 2px solid #fff;
+    margin-bottom: 12px;
+    margin-top: 12px !important;
+    width: 11% !important;
+}
+.desideas button {
+    all: unset;
+}
+
+.propart {
+    padding: 3px 20px;
+    color: #fff;
+    font-weight: 600;
+    line-height: 1.2;
+    font-size: 16px;
+    position: relative;
+    text-align: center;
+    border-right: 2px solid #fff;
+    margin-bottom: 12px;
+    margin-top: 12px !important;
+}
+.propart button {
+    all: unset;
+}
+
+.ecat {
+    padding: 3px 20px;
+    color: #fff;
+    font-weight: 600;
+    line-height: 1.2;
+    font-size: 16px;
+    position: relative;
+    text-align: center;
+    margin-bottom: 12px;
+    margin-top: 12px !important;
+}
+.ecat button {
+    all: unset;
+}
+
+.quote {
+    line-height: 1.2;
+    position: relative;
+    text-align: center;
+    
+}
+.quote button {
+    all: unset;
+    padding-top: 10px;
+}
+
+.greybox {
+    color: #f44500;
+    background-color: #ededed;
+    font-weight: 600;
+    font-size: 16px;
+    height: 50px;
+    text-align: center;
+}
+.greybox button {
+    margin-top: 3px;
+}
+
+
+.dropdown-menu {
+    border-radius: 0px !important;
+    position: absolute;
+    top: 100%;
+    
+}
+
+.btnorange {
+    display: block;
+    text-align: center;
+    background-color: #fc5621 !important;
+    color: white !important;
+    font-weight: 500 !important;
+    font-size: 16px !important;
+    margin-left: 15px !important;
+    margin-right: 15px !important;
+    height: 36px !important;
+}
+
+.btnyellow {
+    display: block;
+    text-align: center;
+    background-color: #fed33d !important;
+    color: block !important;
+    font-weight: 500 !important;
+    font-size: 14px !important;
+    margin-left: 15px !important;
+    padding-bottom: 30px !important;
+    margin-right: 15px !important;
+    height: 32px !important;
+}
+
+.register-link {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.signin-list {
+    font-size: 12px;
+    font-weight: 500;
+    color: #665959;
+}
+
+.user-greeting {
+    font-size: 12px;
+    margin-bottom: -5px;
+    text-align: justify;
+    color: #665959;
+}
+
+.top-user-dropdown:hover .dropdown-menu {
+    display: block !important; 
+    visibility: visible;
+    opacity: 1;
+  }
+  
+
+.showerdoor {
+    background-color: #0062a9;
+    height: 600px;
+    width: 1000px;
+    position: relative;
+    left: 249px;
+    top: -50px;
+    
+}
+.listblue {
+    border-radius: 0px;
+    background-color: #2574A8 !important;
+    border-radius: 0px;
+    margin-left: -22px !important;
+    margin-top: 15px !important;
+}
+.listblue a:hover {
+    color: grey !important;
+}
+
+.bluenav .yellowbox .listbluebtn {
+    color: #000000 !important;
+    background: transparent !important;
+    width: 195px !important;
+    margin-top: -10px !important;
+}
+
+.heading-row {
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    border-bottom: 1px solid white;
+}
+
+.promo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: -20px;
+}
+
+.heading-row2 button {
+    all: unset;
+    font-size: 10px;
+    text-align: center;
+    color: white;
+    border: 1px solid white;
+    border-radius: 4px;
+    height: 25px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.heading-row3 button {
+    all: unset;
+    font-size: 10px;
+    text-align: center;
+    color: white;
+    border: 1px solid white;
+    border-radius: 4px;
+    height: 25px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.custom-input::placeholder {
+    color: lightgrey;
+    opacity: 1; /* Ensures color appears fully */
+  }
+  
+  .custom-input:focus {
+    border-color: #0062a9; /* Optional: Add focus effect */
+    box-shadow: 0 0 5px rgba(0, 98, 169, 0.5); /* Optional: Add glow */
+  }
+
+  .dropdown-toggle::after {
+    display: none !important;
+  }
+  
+  
